@@ -97,3 +97,5 @@ Now you’re ready to take on GitHub like a pro. Each exercise is a small step t
 
 
 
+
+Studying this playground as part of my Git practice.
